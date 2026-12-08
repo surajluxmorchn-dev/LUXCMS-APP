@@ -1,0 +1,112 @@
+.auth-layout {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  /* TEMPORARY gradient. When you add the background image, replace with:
+     background: url('../../../assets/images/auth-bg.png') center bottom / cover no-repeat, #cfe6ff; */
+  background: linear-gradient(180deg, #2f7bff 0, #7fb8ff 160px, #cfe6ff 380px, #eef7ff 100%);
+}
+
+.auth-layout__header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px clamp(16px, 4vw, 56px);
+}
+
+/* Temporary text logo (remove once the real logo image is added) */
+.auth-layout__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: #14216e;
+  white-space: nowrap;
+}
+
+.auth-layout__brand-mark {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  font-size: 1.6rem;
+  color: var(--blue);
+  background: var(--white);
+  border-radius: 10px;
+}
+
+/* Use this for the real logo image */
+.auth-layout__logo {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.auth-layout__divider {
+  width: 1px;
+  height: 44px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.auth-layout__portal {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.auth-layout__portal-icon {
+  width: 34px;
+  height: 34px;
+  color: var(--white);
+}
+
+.auth-layout__portal-text {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.4rem;
+  color: var(--white);
+}
+
+.auth-layout__main {
+  flex: 1;
+  display: flex;
+  width: 100%;
+}
+
+/* Tablet / mobile */
+@media (max-width: 900px) {
+  .auth-layout__header {
+    padding: 16px;
+    gap: 12px;
+  }
+  .auth-layout__brand {
+    font-size: 1.05rem;
+  }
+  .auth-layout__brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+  .auth-layout__logo {
+    height: 38px;
+  }
+  .auth-layout__divider {
+    height: 34px;
+  }
+  .auth-layout__portal-icon {
+    width: 28px;
+    height: 28px;
+  }
+  .auth-layout__portal-text {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Keep header on one line on small phones */
+  .auth-layout__divider,
+  .auth-layout__portal {
+    display: none;
+  }
+}

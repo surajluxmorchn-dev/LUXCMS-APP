@@ -1,0 +1,88 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+db.sqlite3
+staticfiles/
+
+# ===================================
+# PYTHON CACHE FILES
+# ===================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ===================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ===================================
+# VIRTUAL ENVIRONMENTS
+# ===================================
+venv/
+.venv/
+env/
+ENV/
+
+# ===================================
+# LOCAL DATABASE FILES
+# ===================================
+*.db
+*.sqlite
+*.sqlite3
+mongodb-data/
+mongo-data/
+data/
+
+# MongoDB local dumps and backups
+dump/
+*.bson
+*.metadata.json
+
+# ===================================
+# LOCAL DATABASE VALIDATION
+# ===================================
+local_db_validation/
+db_validation/
+local_validation/
+db_test_data/
+database_backups/
+
+# ===================================
+# TESTING & VALIDATION CACHE
+# ===================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ===================================
+# LOG FILES
+# ===================================
+*.log
+logs/
+
+# ===================================
+# IDE & EDITOR FILES
+# ===================================
+.vscode/
+.idea/
+
+# ===================================
+# OPERATING SYSTEM FILES
+# ===================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===================================
+# BUILD FILES
+# ===================================
+build/
+dist/
+*.egg-info/

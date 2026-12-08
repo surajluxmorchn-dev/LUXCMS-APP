@@ -1,0 +1,306 @@
+.signin {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4px clamp(16px, 4vw, 56px) 16px;
+  display: grid;
+  grid-template-columns: 1fr minmax(380px, 460px);
+  gap: 48px;
+  align-items: start;
+}
+
+/* ---------- Welcome text ---------- */
+.signin__welcome {
+  padding-top: clamp(24px, 6vw, 72px);
+}
+
+.signin__title {
+  margin: 0 0 20px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+  line-height: 1.18;
+  color: var(--blue);
+}
+
+.signin__title-accent {
+  position: relative;
+  display: inline-block;
+  color: var(--teal);
+}
+
+.signin__title-accent::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 80px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--teal);
+}
+
+.signin__desc {
+  margin: 0;
+  max-width: 340px;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--blue);
+}
+
+/* ---------- Card ---------- */
+.signin__card {
+  width: 100%;
+  background: var(--white);
+  border-radius: 22px;
+  padding: 18px 28px 16px;
+  box-shadow: 0 20px 50px rgba(18, 70, 160, 0.2);
+}
+
+.signin__avatar {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  color: var(--blue);
+  background: var(--blue-light);
+  border-radius: 18px;
+}
+
+.signin__avatar svg {
+  width: 36px;
+  height: 36px;
+  display: block;
+}
+
+.signin__card-title {
+  margin: 8px 0 4px;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 3vw, 2.1rem);
+  color: var(--navy);
+}
+
+.signin__card-subtitle {
+  margin: 0 0 16px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--navy);
+}
+
+.signin__form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.signin .field {
+  gap: 6px;
+}
+
+.signin .field__input {
+  height: 46px;
+}
+
+.signin .btn--primary {
+  height: 48px;
+}
+
+/* ---------- Password rules checklist ---------- */
+.pw-rules {
+  list-style: none;
+  margin: -8px 0 0;
+  padding: 10px 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5px;
+  background: #dcecff;
+  border-radius: 12px;
+}
+
+.pw-rules__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8125rem;
+  color: var(--navy);
+  transition: color 0.15s;
+}
+
+.pw-rules__item svg {
+  width: 16px;
+  height: 16px;
+  padding: 3px;
+  flex-shrink: 0;
+  color: #8793a8;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  transition: background 0.15s, color 0.15s;
+}
+
+.pw-rules__item--ok {
+  color: var(--navy);
+}
+
+.pw-rules__item--ok svg {
+  background: #00a629;
+  border-color: #00a629;
+  color: var(--white);
+}
+
+/* ---------- Remember me / Forgot ---------- */
+.signin__options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.signin__remember {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.signin__remember input {
+  position: absolute;
+  opacity: 0;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.signin__checkbox {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  background: var(--white);
+  display: grid;
+  place-items: center;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.signin__checkbox::after {
+  content: '';
+  width: 6px;
+  height: 12px;
+  margin-top: -2px;
+  border: solid var(--white);
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg) scale(0);
+  transition: transform 0.15s;
+}
+
+.signin__remember input:checked + .signin__checkbox {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.signin__remember input:checked + .signin__checkbox::after {
+  transform: rotate(45deg) scale(1);
+}
+
+.signin__remember input:focus-visible + .signin__checkbox {
+  outline: 3px solid rgba(10, 92, 245, 0.35);
+  outline-offset: 2px;
+}
+
+.signin__forgot {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.signin__forgot:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Divider ---------- */
+.signin__divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 18px 0 12px;
+  font-size: 0.95rem;
+}
+
+.signin__divider::before,
+.signin__divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #cfd6ea;
+}
+
+/* ---------- Secure note ---------- */
+.signin__secure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.signin__secure svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: block;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .signin {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    justify-items: center;
+    padding-bottom: 32px;
+  }
+
+  .signin__welcome {
+    padding-top: 8px;
+    text-align: center;
+  }
+
+  .signin__desc {
+    margin: 0 auto;
+  }
+
+  .signin__card {
+    max-width: 480px;
+  }
+}
+
+@media (max-width: 480px) {
+  .signin__card {
+    padding: 20px 18px 16px;
+    border-radius: 18px;
+  }
+
+  .signin__title {
+    font-size: 1.9rem;
+  }
+
+  .signin__options {
+    justify-content: center;
+  }
+
+  .pw-rules {
+    grid-template-columns: 1fr;
+  }
+}
